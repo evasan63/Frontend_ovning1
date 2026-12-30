@@ -2,7 +2,7 @@
 
 ## Projektbeskrivning
 
-Detta projekt är en praktisk övning i CSS Flexbox. Syftet är att skapa ett responsivt parkeringsgarage där åtta bilar organiseras i parkeringsrutor med hjälp av Flexbox.
+Detta projekt är en praktisk övning i CSS Flexbox. Ett responsivt parkeringsgarage är skapat där åtta bilar organiseras i parkeringsrutor med hjälp av Flexbox.
 
 Övningen demonstrerar hur element placeras, centreras och automatiskt fördelas över flera rader beroende på tillgängligt utrymme.
 
@@ -27,21 +27,21 @@ Projektet kräver inga externa bibliotek eller JavaScript.
 
 ```text
 FlexboxGarage/
-├── övning1.html
+├── index.html
 ├── garage-flex.css
 └── README.md
 ```
 
 ## Uppgiftens krav
 
-| Krav | Implementering |
-| --- | --- |
-| Maximalt 800 px brett garage | `max-width: 800px` |
-| Centrerat garage | `margin: 0 auto` |
-| Parkeringsrutor bredvid varandra | `display: flex` och `flex-direction: row` |
-| Automatisk radbrytning | `flex-wrap: wrap` |
-| Jämna mellanrum | `gap: 12px` |
-| Centrerade bilar | `justify-content: center` och `align-items: center` |
+| Krav                             | Implementering                                      |
+| -------------------------------- | --------------------------------------------------- |
+| Maximalt 800 px brett garage     | `max-width: 800px`                                  |
+| Centrerat garage                 | `margin: 0 auto`                                    |
+| Parkeringsrutor bredvid varandra | `display: flex` och `flex-direction: row`           |
+| Automatisk radbrytning           | `flex-wrap: wrap`                                   |
+| Jämna mellanrum                  | `gap: 12px`                                         |
+| Centrerade bilar                 | `justify-content: center` och `align-items: center` |
 
 ## Implementation
 
@@ -51,13 +51,13 @@ Garaget består av en yttre container, ett garagegolv och åtta parkeringsplatse
 
 ```html
 <div class="garage-container">
-    <h1>Flexbox Parkeringsgarage</h1>
-    <div class="garage-floor">
-        <div class="parking-spot">
-            <span class="car red">🚗</span>
-        </div>
-        <!-- Ytterligare sju parkeringsplatser -->
+  <h1>Flexbox Parkeringsgarage</h1>
+  <div class="garage-floor">
+    <div class="parking-spot">
+      <span class="car red">🚗</span>
     </div>
+    <!-- Ytterligare sju parkeringsplatser -->
+  </div>
 </div>
 ```
 
@@ -65,8 +65,8 @@ Garaget består av en yttre container, ett garagegolv och åtta parkeringsplatse
 
 ```css
 .garage-container {
-    max-width: 800px;
-    margin: 0 auto;
+  max-width: 800px;
+  margin: 0 auto;
 }
 ```
 
@@ -76,11 +76,11 @@ Garaget begränsas till 800 pixlars bredd och centreras horisontellt med automat
 
 ```css
 .garage-floor {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 12px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
 }
 ```
 
@@ -90,11 +90,11 @@ Garaget begränsas till 800 pixlars bredd och centreras horisontellt med automat
 
 ```css
 .parking-spot {
-    width: 160px;
-    height: 80px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  width: 160px;
+  height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 ```
 
@@ -113,7 +113,7 @@ Vid maximal garagebredd får fyra bilar plats per rad. När webbläsarfönstret 
 Layouten kräver inga media queries för själva radbrytningen. För bättre stöd på mobila enheter kan följande läggas till i HTML-filens `head`:
 
 ```html
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 ```
 
 ## Starta projektet
